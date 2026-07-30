@@ -380,6 +380,26 @@
     display: none;
   }
 
+  /*
+   * The landing page's translation figure resolves one row at a time, which is
+   * the product's action: an answer arrives, a clause follows from it. Reduced
+   * motion is honoured by the global rule at the end of this file.
+   */
+  @keyframes settle {
+    from {
+      opacity: 0;
+      transform: translateY(0.375rem);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .settle {
+    animation: settle 0.5s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+  }
+
   /* Hatched fill marks content the system could not complete. */
   .placeholder-fill {
     background-image: repeating-linear-gradient(
